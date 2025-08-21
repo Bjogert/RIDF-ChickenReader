@@ -1,0 +1,44 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)", 
+      "Read(./secrets/**)",
+      "Read(./include/secrets.h)",
+      "Write(./include/secrets.h)",
+      "Read(./.credentials)",
+      "Read(./.auth)",
+      "Read(./private/**)"
+    ],
+    "ask": [
+      "Bash(git push*)",
+      "Bash(git push --force*)",
+      "Bash(docker *)",
+      "Bash(curl*)",
+      "Bash(wget*)",
+      "Bash(npm publish*)",
+      "Bash(pio run * -t upload*)",
+      "Write(./platformio.ini)",
+      "Write(./src/main.cpp)"
+    ],
+    "allow": [
+      "Bash(git status*)",
+      "Bash(git log*)",
+      "Bash(git diff*)",
+      "Bash(git add*)",
+      "Bash(git commit*)",
+      "Bash(pio run*)",
+      "Bash(pio test*)",
+      "Bash(pio check*)",
+      "Read(./src/**)",
+      "Read(./lib/**)",
+      "Read(./test/**)",
+      "Read(./include/README)",
+      "Read(./README.md)",
+      "Read(./platformio.ini)",
+      "Write(./test/**)",
+      "Write(./lib/**)",
+      "Write(./docs/**)"
+    ]
+  }
+}
